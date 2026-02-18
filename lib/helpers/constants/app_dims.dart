@@ -6,6 +6,8 @@ class AppDimensions {
   static const double defaultSpacing = 16.0;
   static const double defaultRadius = 12.0;
   static const double fontSizeHeading = 20.0;
+  static const double fontSizeMedium = 25.0;
+  static const double fontSizeLarge = 30.0;
   static const double fontSizeTitle = 18.0;
   static const double fontSizeBody = 13.0;
 
