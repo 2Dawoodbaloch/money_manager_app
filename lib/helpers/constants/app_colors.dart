@@ -1,7 +1,6 @@
 import 'dart:ui';
 
 class AppColors {
-  AppColors._();
 
   // Base Colors
   static const Color primaryDark = Color(0xFF65D5CA);

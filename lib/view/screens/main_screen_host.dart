@@ -31,29 +31,40 @@ class _MainScreenHostState extends State<MainScreenHost> {
   Widget build(BuildContext context) {
     return Consumer<MainScreenController>(builder: (context,value, child){
       return Scaffold(
+        // floatingActionButtonLocation:
+        // FloatingActionButtonLocation.centerDocked,
+        // floatingActionButton:
+        // FloatingActionButton(onPressed: (){},
+        //   shape : const CircleBorder(),
+        //   child: Icon(
+        //     Icons.add,
+        //     color: AppColors.fontDarker,
+        //   ),
+        // ),
         body: buildTabContent(value.currentIndex),
         bottomNavigationBar: BottomNavigationBar(
           currentIndex: value.currentIndex,
           onTap: (index){
            value.setIndex(index);
-           print("Selected tab: $index");
           },
           unselectedItemColor: AppColors.fontLight,
           selectedItemColor: AppColors.secondaryDark,
-          items: const [
+          items: [
             BottomNavigationBarItem(
-              icon: Image(image: AssetImage("assets/icons/home-1.png")),
-              label: "Home",
+             icon: Image.asset("assets/icons/home-1.png"),
+              label: "Home"
             ),
             BottomNavigationBarItem(
-              icon: Image(image: AssetImage("assets/icons/chart-vertical.png")),
+              icon: Image.asset("assets/icons/chart-vertical.png"),
               label: "Stat",
             ),
             BottomNavigationBarItem(
-              icon: Image(image: AssetImage("assets/icons/wallet.png")),
+              icon: Image.asset("assets/icons/wallet.png"),
               label: "Wallet",
             ),
-            BottomNavigationBarItem(icon: Image(image: AssetImage("assets/icons/user-1.png")),label: "User")
+            BottomNavigationBarItem(
+                icon: Image.asset("assets/icons/user-1.png"),
+                label: "User")
           ],
         ),
       );

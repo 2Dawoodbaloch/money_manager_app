@@ -11,7 +11,7 @@ class UserInfo {
   final String totalBalance;
   final String inflow;
   final String outflow;
-  final String transactions;
+  final List<Transactions> transactions;
 
   const UserInfo({required this.userName,
     required this.totalBalance,
@@ -21,17 +21,11 @@ class UserInfo {
 
 }
 
-const userInfo = UserInfo(
-    userName: "Jacob",
-    totalBalance: "\$6070",
-    inflow: "\$4000",
-    outflow: "\$2000",
-    transactions: "transactions1");
-
 
 class Transactions {
   final ItemCategoryType categoryType;
   final TransactionType transactionType;
+  final String itemImage;
   final String itemCategoryName;
   final String itemName;
   final String amount;
@@ -40,6 +34,7 @@ class Transactions {
   const Transactions({
     required this.categoryType,
     required this.transactionType,
+    required this.itemImage,
     required this.itemCategoryName,
     required this.itemName,
     required this.amount,
@@ -48,10 +43,11 @@ class Transactions {
 }
 
 
-List<Transactions> transcation1 = [
+List<Transactions> transaction1 = [
   Transactions(
       categoryType: ItemCategoryType.fashion,
       transactionType: TransactionType.outflow,
+      itemImage: "assets/images/shoes.png",
       itemCategoryName: "Shoes",
       itemName: "Nike",
       amount: "\$40.00",
@@ -59,28 +55,39 @@ List<Transactions> transcation1 = [
   Transactions(
       categoryType: ItemCategoryType.fashion,
       transactionType: TransactionType.outflow,
+      itemImage: "assets/images/car.png",
       itemCategoryName: "bag",
       itemName: "gucci",
       amount: "\$20.00",
       date: "March 26"),
 ];
 
-List<Transactions> transcation2 = [
+List<Transactions> transaction2 = [
   Transactions(
       categoryType: ItemCategoryType.payments,
       transactionType: TransactionType.inflow,
-      itemCategoryName: "Shoes",
+      itemImage: "assets/images/trousers.png",
+      itemCategoryName: "Payment",
       itemName: "transfer from eden",
       amount: "\$9000.00",
       date: "july 26"),
   Transactions(
       categoryType: ItemCategoryType.grocery,
       transactionType: TransactionType.outflow,
+      itemImage: "assets/images/tshirt.png",
       itemCategoryName: "food",
       itemName: "chicken",
       amount: "\$60.00",
       date: "April 26"),
 ];
+
+
+final userData = UserInfo(
+    userName: "Jacob",
+    totalBalance: "\$6070",
+    inflow: "\$4000",
+    outflow: "\$2000",
+    transactions: transaction1);
 
 
 

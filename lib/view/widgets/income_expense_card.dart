@@ -18,6 +18,9 @@ class IncomeExpenseCard extends StatelessWidget {
     return Container(
      decoration: BoxDecoration(
        color: color,
+       boxShadow:[
+         BoxShadow(color: Colors.black12,offset: Offset.zero,spreadRadius: 3.0,blurRadius: 12),
+       ] ,
        borderRadius: BorderRadius.circular(radius!)
      ),
       padding: EdgeInsets.all(AppDimensions.defaultSpacing),
